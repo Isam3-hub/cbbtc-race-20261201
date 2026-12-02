@@ -5,10 +5,10 @@
 [![reward](https://make.fun/badge/btc-race-24h-20261201-1800/Isam3-hub/cbbtc-race-20261201/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
 
 A long-only paper-trading bot for cbBTC 1-minute bars, built to chase a paid place rather than a
-positive average. It buys once with all its cash on a 0.6% fall from the running 24-hour high (or at
-bar 720 if none came), banks the run when selling would leave +26 USDC after costs, and otherwise
-holds to the end with no stop. Simulated on public 1-minute BTC data its mean PnL is negative (about
--4 USDC): it accepts losing days for the chance of a big one.
+positive average. It buys once with all its cash on a 0.3% fall from the running 24-hour high (or at
+bar 60 if none came) and has no stop. It banks the run when selling would leave +40 USDC after costs
+before bar 720, or +10 from then on, raised to 70% of the best ride the window has offered so far
+when that is more; otherwise it holds to the end. It accepts losing days for the chance of a big one.
 
 ## Run it
 
