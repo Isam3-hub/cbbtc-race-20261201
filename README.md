@@ -4,10 +4,11 @@
 [![rank](https://make.fun/badge/btc-race-24h-20261201-1800/Isam3-hub/cbbtc-race-20261201/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
 [![reward](https://make.fun/badge/btc-race-24h-20261201-1800/Isam3-hub/cbbtc-race-20261201/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
 
-A long-only paper-trading bot for cbBTC 1-minute bars. It waits for a 1.25% fall from the 4-hour
-high, buys once with all its cash, sells 2.25% above its fill, and otherwise holds to the end.
-Simulated on 150 days of public 1-minute BTC data (6-hourly 24-hour windows), this rule made
-15 USDC or more in 14% of windows, with a mean of -1.6 USDC: a shot at a placing, not an edge.
+A long-only paper-trading bot for cbBTC 1-minute bars, built to chase a paid place rather than a
+positive average. It buys once with all its cash on a 0.6% fall from the running 24-hour high (or at
+bar 720 if none came), banks the run when selling would leave +26 USDC after costs, and otherwise
+holds to the end with no stop. Simulated on public 1-minute BTC data its mean PnL is negative (about
+-4 USDC): it accepts losing days for the chance of a big one.
 
 ## Run it
 
